@@ -11,7 +11,7 @@
 リポジトリをクローンし、`water` コマンドに実行権限を付与します。
 
 ```bash
-git clone https://github.com/Yuuki-Fujisawa/water.git
+git clone https://github.com/Yuuki-Fujisawa/robosys_kadai1.git
 cd robosys_kadai1
 chmod +x water
 ```
