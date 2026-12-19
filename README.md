@@ -6,14 +6,19 @@
 
 - Python 3
 
+## テスト環境
+- Ubuntu 24.04.1 LTS
+
+
 ## インストール・準備
 
 リポジトリをクローンし、`water` コマンドに実行権限を付与します。
 
 ```bash
-git clone https://github.com/Yuuki-Fujisawa/robosys_kadai1.git
-cd robosys_kadai1
-chmod +x water
+
+$　git clone https://github.com/Yuuki-Fujisawa/robosys_kadai1.git
+$　cd robosys_kadai1
+$　chmod +x water　
 ```
 
 ## 使い方
@@ -21,7 +26,7 @@ chmod +x water
 `./water` とだけ打ってEnter を押し、1行につき「容量(mL) 本数 値段(円)」を半角スペース区切りで入力して Enter を押します。入力が終わったら、新しい行で Ctrl キーを押しながら D を押します。
 
 ```bash
-./water
+$　./water
 500 6 600
 ```
 （入力後に Ctrl + D を押すと、100mLあたりの値段が出力されます）
@@ -31,20 +36,28 @@ chmod +x water
 ```text
 20.00
 ```
-複数行まとめて入力することもできます。
 
+## パイプやリダイレクトで渡す場合
+
+パイプ（|）を使って標準入力からデータを渡すこともできます。
 ```bash
-./water
-500 6 600
-2000 6 1200
+$echo "500 6 600" | ./water
 ```
+
 ### 出力例
 
 ```text
 20.00
-10.00
 ```
 
-（Ctrl + D を押すと、各行の計算結果が順番に出力されます）
+
+## エラー処理・終了ステータス
+
+```text
+正常に計算できた場合は終了ステータス 0 を返します。
+
+空行、項目数の不足・過剰、数値以外、0以下の容量・本数、負の値段が入力された場合は標準エラー出力（stderr）にエラーメッセージを出力し、終了ステータス 1 を返します。
+```
+
 - このソフトウェアパッケージは、3条項BSDライセンスの下、再頒布および使用が許可されます。
 - © 2026 Yuuki Fujisawa
