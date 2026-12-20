@@ -7,23 +7,22 @@
 - Python 3.10〜3.14
 
 ## テスト環境
-- Ubuntu 24.04.1 LTS
 
+- Ubuntu 24.04 LTS
 
 ## インストール・準備
 
 リポジトリをクローンし、`water` コマンドに実行権限を付与します。
 
 ```bash
-
 $ git clone https://github.com/Yuuki-Fujisawa/robosys_kadai1.git
 $ cd robosys_kadai1
-$ chmod +x water　
+$ chmod +x water
 ```
 
 ## 使い方
 
-`./water` とだけ打ってEnter を押し、1行につき「容量(mL) 本数 値段(円)」を半角スペース区切りで入力して Enter を押します。入力が終わったら、新しい行で Ctrl キーを押しながら D を押します。
+`./water` とだけ打ってEnter を押し、1行につき「容量（mL） 本数 値段（円）」を半角スペース区切りで入力して Enter を押します。入力が終わったら、新しい行で Ctrl キーを押しながら D を押します。
 
 ```bash
 $ ./water
@@ -40,6 +39,7 @@ $ ./water
 ## パイプやリダイレクトで渡す場合
 
 パイプ（|）を使って標準入力からデータを渡すこともできます。
+
 ```bash
 $ echo "500 6 600" | ./water
 ```
