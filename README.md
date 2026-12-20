@@ -16,9 +16,9 @@
 
 ```bash
 
-$　git clone https://github.com/Yuuki-Fujisawa/robosys_kadai1.git
-$　cd robosys_kadai1
-$　chmod +x water　
+$ git clone https://github.com/Yuuki-Fujisawa/robosys_kadai1.git
+$ cd robosys_kadai1
+$ chmod +x water　
 ```
 
 ## 使い方
@@ -26,7 +26,7 @@ $　chmod +x water　
 `./water` とだけ打ってEnter を押し、1行につき「容量(mL) 本数 値段(円)」を半角スペース区切りで入力して Enter を押します。入力が終わったら、新しい行で Ctrl キーを押しながら D を押します。
 
 ```bash
-$　./water
+$ ./water
 500 6 600
 ```
 （入力後に Ctrl + D を押すと、100mLあたりの値段が出力されます）
@@ -41,7 +41,7 @@ $　./water
 
 パイプ（|）を使って標準入力からデータを渡すこともできます。
 ```bash
-$　echo "500 6 600" | ./water
+$ echo "500 6 600" | ./water
 ```
 
 ### 出力例
