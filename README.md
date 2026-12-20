@@ -4,7 +4,7 @@
 
 ## 必要環境
 
-- Python 3
+- Python 3.10〜3.14
 
 ## テスト環境
 - Ubuntu 24.04.1 LTS
